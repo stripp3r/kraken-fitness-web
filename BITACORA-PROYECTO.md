@@ -772,6 +772,26 @@ rehace el video: mismo ffmpeg (`scale=720:1280`, `libx264 -crf 27 -preset slow
 
 ---
 
+## 6.duovicies. Mínimo Letal a la venta + PDF Anti-Flakardo v2 (2026-11-13)
+
+- **Anti-Flakardo:** el libro publicado en la app (bucket `productos`,
+  `Protocolo_Anti-Flakardo.pdf`) es la **versión 2 (39 págs.)**, subida el 11/11 con
+  respaldo `Protocolo_Anti-Flakardo_v1_respaldo.pdf`. El sitio no sirve PDFs (solo la app).
+- **Mínimo Letal** (antes Minimalista): ficha `planes/minimo-letal.html` (+ EN), portada
+  `img/minimo-letal-hero.jpg` (de `PDFS\PLAN MINIMALISTA\imagenes\portada.png`,
+  ilustración con IA que muestra un parecido a Mike Mentzer: ojo con derechos de
+  imagen), tarjeta del inicio con "Ver plan". Producto id 7, slug `minimalista`
+  (checkout `?producto=minimalista`), nombre "KRAKEN Mínimo Letal", US$29,99 / ARS 45.000,
+  rutina id 33 (A/B/C, 18 ejercicios) y PDF `Minimo_Letal.pdf` (35 págs.), activo. La rutina
+  vieja 11 queda desvinculada (no borrada). Verificado 13/11: los 3 PDFs (39/33/35 págs.)
+  con WhatsApp wa.me/543417211050 y los 6 checkouts (MP y PayPal) redirigen bien.
+- Vendibles hoy: Anti-Flakardo, Grasa Sub-0 y Mínimo Letal. Ocultos: Hybrid Build y Modo
+  Búnker (Modo Búnker tiene PDF en `PDFS\PLAN EN CASA`, pendiente de revisión).
+- Pendiente conocido: varios ejercicios de las rutinas no tienen `video_url` (las imágenes
+  sí): Anti-Flakardo 13, Grasa Sub-0 9, Mínimo Letal 7. No bloquea la venta.
+
+---
+
 ## 7. Dónde está todo (resumen rápido)
 
 ```
